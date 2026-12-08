@@ -1,12 +1,12 @@
 {
-  "exported_at": "2026-12-07T00:03:33+00:00",
+  "exported_at": "2026-12-08T00:04:41+00:00",
   "source_db": "/home/ubuntu/vrp-ai-sandbox/data/decisions.db",
   "tables": {
     "decisions": {
       "act_type": "Рішення Дисциплінарної палати",
       "json": "decisions.json",
       "schema": "schemas/extraction_schema.json",
-      "records": 238,
+      "records": 239,
       "errors": 1,
       "error_rows": [
         {
@@ -19,7 +19,7 @@
       "act_type": "Ухвала про відкриття дисциплінарної справи",
       "json": "rulings.json",
       "schema": "schemas/ruling_schema.json",
-      "records": 293,
+      "records": 295,
       "errors": 0,
       "error_rows": []
     },
@@ -27,7 +27,7 @@
       "act_type": "Рішення ВРП за скаргою на рішення ДП",
       "json": "reviews.json",
       "schema": "schemas/review_schema.json",
-      "records": 69,
+      "records": 70,
       "errors": 0,
       "error_rows": []
     }
