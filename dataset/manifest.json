@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-21T00:04:11+00:00",
+  "exported_at": "2026-12-22T00:06:31+00:00",
   "source_db": "/home/ubuntu/vrp-ai-sandbox/data/decisions.db",
   "tables": {
     "decisions": {
@@ -19,7 +19,7 @@
       "act_type": "Ухвала про відкриття дисциплінарної справи",
       "json": "rulings.json",
       "schema": "schemas/ruling_schema.json",
-      "records": 304,
+      "records": 305,
       "errors": 0,
       "error_rows": []
     },
