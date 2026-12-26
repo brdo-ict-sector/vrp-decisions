@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-25T00:05:08+00:00",
+  "exported_at": "2026-12-26T00:04:37+00:00",
   "source_db": "/home/ubuntu/vrp-ai-sandbox/data/decisions.db",
   "tables": {
     "decisions": {
@@ -19,7 +19,7 @@
       "act_type": "Ухвала про відкриття дисциплінарної справи",
       "json": "rulings.json",
       "schema": "schemas/ruling_schema.json",
-      "records": 315,
+      "records": 316,
       "errors": 0,
       "error_rows": []
     },
@@ -27,7 +27,7 @@
       "act_type": "Рішення ВРП за скаргою на рішення ДП",
       "json": "reviews.json",
       "schema": "schemas/review_schema.json",
-      "records": 76,
+      "records": 77,
       "errors": 0,
       "error_rows": []
     }
